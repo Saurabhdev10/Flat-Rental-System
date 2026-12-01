@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: rental-backend
+  datasource:
+    url: jdbc:mysql://localhost:3306/rental_db?useSSL=false&serverTimezone=Asia/Kolkata&allowPublicKeyRetrieval=true
+    username: root
+    password: mysql123@
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.rental: DEBUG

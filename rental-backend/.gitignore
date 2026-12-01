@@ -1,0 +1,16 @@
+# Backend
+rental-backend/target/
+*.class
+*.log
+
+# Frontend (for later)
+rental-frontend/node_modules/
+rental-frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Secrets
+*.env
