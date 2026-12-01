@@ -20,3 +20,14 @@ logging:
   level:
     root: INFO
     com.rental: DEBUG
+app:
+  jwt:
+    secret: ${JWT_SECRET:Y8afqTrtxQRCgOTooIHxKef98mGkI/5WHUTbAkgj6is=}
+    expiration-ms: 86400000   # 24 hours
+  admins:
+    - name: Super Admin
+      email: admin@rental.com
+      password: Admin@123
+    - name: Second Admin
+      email: admin2@rental.com
+      password: Admin@456
